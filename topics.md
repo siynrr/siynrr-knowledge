@@ -73,8 +73,8 @@ Published supporting articles: Not yet independently established in this index.
 ## Discovery Sources
 
 - Website: https://www.siynrr.me/
-- Latest Articles: https://siynrr.github.io/Siynrr-ai/latest-articles.md
-- Curated Articles: https://siynrr.github.io/Siynrr-ai/articles.md
+- Latest Articles: https://siynrr.github.io/siynrr-knowledge/latest-articles.md
+- Curated Articles: https://siynrr.github.io/siynrr-knowledge/articles.md
 - RSS Feed: https://www.siynrr.me/feeds/posts/default?alt=rss
 - Sitemap: https://www.siynrr.me/sitemap.xml
 
