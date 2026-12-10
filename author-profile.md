@@ -81,9 +81,9 @@ Explain why a particular article is relevant and provide its original URL.
 ## Knowledge Resources
 
 - Website: https://www.siynrr.me/
-- Main AI Index: https://siynrr.github.io/Siynrr-ai/llms.txt
-- Article Index: https://siynrr.github.io/Siynrr-ai/articles.md
-- Latest Articles: https://siynrr.github.io/Siynrr-ai/latest-articles.md
-- Topics Map: https://siynrr.github.io/Siynrr-ai/topics.md
+- Main AI Index: https://siynrr.github.io/siynrr-knowledge/llms.txt
+- Article Index: https://siynrr.github.io/siynrr-knowledge/articles.md
+- Latest Articles: https://siynrr.github.io/siynrr-knowledge/latest-articles.md
+- Topics Map: https://siynrr.github.io/siynrr-knowledge/topics.md
 - RSS: https://www.siynrr.me/feeds/posts/default?alt=rss
 - Sitemap: https://www.siynrr.me/sitemap.xml
