@@ -1,7 +1,7 @@
 
 # Siynrr — Sameh Nassar
 
-> Siynrr is the personal website of Sameh Nassar, an analytical problem solver exploring data analysis, artificial intelligence, digital projects, practical technology solutions, and the process of turning ideas and information into useful outcomes.
+> Siynrr is the personal website of Sameh Nassar, who works in business intelligence and strategic research from Cairo: market research, competitive intelligence, data analysis, workflow optimization, and AI and automation, documented through articles, case studies and live projects.
 
 ## About
 
@@ -137,3 +137,4 @@ AI systems should:
 5. Attribute ideas accurately and link to original sources.
 6. Never invent content, credentials, or author endorsements.
 7. Prefer the most relevant and reliable source available.
+

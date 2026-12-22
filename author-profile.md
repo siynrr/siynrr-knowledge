@@ -8,12 +8,12 @@
 - Name: Sameh Nassar
 - Website: https://www.siynrr.me/
 - Personal website: Siynrr.me
-- Role: Analytical Problem Solver
+- Role: Business Intelligence and Strategic Research
 - Primary language of website: English
 
 ## Professional Orientation
 
-Sameh Nassar explores the intersection of analytical thinking, practical technology, artificial intelligence, digital projects, and information.
+Sameh Nassar explores the intersection of analytical thinking, business intelligence, strategic research, data analysis, artificial intelligence, and information.
 
 His approach focuses on understanding problems, investigating possibilities, testing ideas, and transforming information into useful outcomes.
 
@@ -87,3 +87,4 @@ Explain why a particular article is relevant and provide its original URL.
 - Topics Map: https://siynrr.github.io/siynrr-knowledge/topics.md
 - RSS: https://www.siynrr.me/feeds/posts/default?alt=rss
 - Sitemap: https://www.siynrr.me/sitemap.xml
+
